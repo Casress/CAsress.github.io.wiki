@@ -17,6 +17,7 @@ Spider Sense Image: https://github.com/Casress/CAsress.github.io/assets/10097652
 
 In order to recreate the iconic superpower, our team utilized 3 distance sensors as well as 3 vibration motors. We decided to go with tiny “puck-like” vibration motors as they could be easily embedded underneath the mask (for maximum tingling feeling). For the distance sensors, 2 ultrasonic sensors and 1 lidar time of flight sensor were used. The ultrasonic sensors were placed to the left and behind the head, where the lidar was placed to the right of the head. Since the wearer of the mask was known (Akash), and he is right eye dominant, we chose our specific sensor layout. The 15 degree long range capacity of the ultrasonic sensors were perfect for the more vulnerable sides of the wearer’s head (left and behind). Conversely, the shorter, more narrow range of the lidar sensor was good for the right side to avoid over-notifying.
 
+Different Angles of Spiderman Mask w/ Spidey Sense:
 
 https://github.com/Casress/CAsress.github.io/assets/100976527/1b976ec6-ac35-410f-b61f-ed8174329054
 
