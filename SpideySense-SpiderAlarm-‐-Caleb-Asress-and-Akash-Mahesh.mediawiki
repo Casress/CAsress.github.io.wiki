@@ -13,26 +13,25 @@ Demo Videos:
 =Project Description=
 For our final project, we wanted to recreate and enable the abilities of one of our favorite superheroes -spiderman. And, out of all of Spiderman’s abilities, we chose to focus on the Spidey Sense. The spidey sense is the webslinger’s iconic ability to detect danger even when he can’t see it. Described as a “tingling” sensation, the spider sense gives Spiderman a directional sensation to alert him to incoming threats like projectiles. 
 
-![SpiderSenseImage1](https://github.com/Casress/CAsress.github.io/assets/100976527/6b7b07de-d10c-4e88-8796-b67c81ff4e84)
+Spider Sense Image: https://github.com/Casress/CAsress.github.io/assets/100976527/6b7b07de-d10c-4e88-8796-b67c81ff4e84
 
 In order to recreate the iconic superpower, our team utilized 3 distance sensors as well as 3 vibration motors. We decided to go with tiny “puck-like” vibration motors as they could be easily embedded underneath the mask (for maximum tingling feeling). For the distance sensors, 2 ultrasonic sensors and 1 lidar time of flight sensor were used. The ultrasonic sensors were placed to the left and behind the head, where the lidar was placed to the right of the head. Since the wearer of the mask was known (Akash), and he is right eye dominant, we chose our specific sensor layout. The 15 degree long range capacity of the ultrasonic sensors were perfect for the more vulnerable sides of the wearer’s head (left and behind). Conversely, the shorter, more narrow range of the lidar sensor was good for the right side to avoid over-notifying.
 
 
-![IMG_7189](https://github.com/Casress/CAsress.github.io/assets/100976527/1b976ec6-ac35-410f-b61f-ed8174329054)
+https://github.com/Casress/CAsress.github.io/assets/100976527/1b976ec6-ac35-410f-b61f-ed8174329054
 
 
-![IMG_7190](https://github.com/Casress/CAsress.github.io/assets/100976527/aa952ae6-ed87-4fa5-a0c5-077d29f43337)
+https://github.com/Casress/CAsress.github.io/assets/100976527/aa952ae6-ed87-4fa5-a0c5-077d29f43337
 
 
-![IMG_7191](https://github.com/Casress/CAsress.github.io/assets/100976527/c709a18f-39e0-40e6-8b2f-75ec2356b456)
+https://github.com/Casress/CAsress.github.io/assets/100976527/c709a18f-39e0-40e6-8b2f-75ec2356b456
 
 To pair alongside the Spiderman mask, we developed a bluetooth “Spider Alarm” that could play a siren audio after input from a phone. The purpose of the alarm is two-fold: 1) it can be planted as a distraction in settings where Spiderman is being stealthy, and 2) it can be planted on incapacitated enemies to alert nearby law enforcement (while Spiderman makes an escape).
 
 
 Block Diagram for Project:
 
-
-![ECEblockdiagram](https://github.com/Casress/CAsress.github.io/assets/100976527/5b39c576-a56c-4e03-90eb-8f1c0050e574)
+https://github.com/Casress/CAsress.github.io/assets/100976527/5b39c576-a56c-4e03-90eb-8f1c0050e574
 
 =Parts List=
 * 2x MBED LPC1768
