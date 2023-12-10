@@ -185,21 +185,21 @@ int main()
 |-
 | GND || GND || GND || GND || GND || GND || GND
 |-
-| p20 || SIG || nc || nc || nc || nc || 
+| p20 || SIG || nc || nc || nc || nc || nc
 |-
-| p21 || nc || SIG || nc || nc || nc || 
+| p21 || nc || SIG || nc || nc || nc || nc
 |-
-| p22 || nc || nc || SIG  || nc || nc || 
+| p22 || nc || nc || SIG  || nc || nc || nc
 |-
-| p26 || | || | || | || SHDN || |||
+| p26 || nc || nc || nc || SHDN || nc || nc
 |-
-| p27|| | || | || | || SCL || | ||
+| p27|| nc || nc || nc || SCL || nc || nc
 |-
-| p28 || ||  ||  || SDA ||  || 
+| p28 || nc || nc  || nc  || SDA || nc || nc
 |-
-| 5V || | || | || | || | || VCC || VCC
+| 5V || nc || nc || nc || nc || VCC || VCC
 |-
-| p6 || | || | || | || | || TRIG || 
+| p6 || nc || nc || nc || nc || TRIG || nc
 |-
 | p7 || | || | || | || | || ECHO || 
 |-
@@ -213,21 +213,21 @@ int main()
 {| class="wikitable"
 ! MBED!! Speaker !! Audio Amplifier !! BlueTooth !
 |-
-| 3.3V  ||  || pwr + ||  ||
+| 3.3V  || nc || pwr + || nc 
 |-
-| GND ||  || pwr -  || GND and CTS||
+| GND || nc || pwr -  || GND and CTS
 |-
-| p26 || SIG || || 
+| p26 || SIG ||nc || nc 
 |-
-|  ||  + || out + ||  ||
+| nc ||  + || out + || nc 
 |-
-| || - || out -||   ||
+| nc || - || out -|| nc
 |-
-| nc ||  ||  || RTS || 
+| nc || nc || nc || RTS  
 |-
-| p27 || ||  || TXO ||
+| p27 || nc || nc  || TXO 
 |-
-| p28 ||  || || RXI || 
+| p28 || nc || nc || RXI  
 |}
 
 
