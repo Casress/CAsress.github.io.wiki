@@ -185,11 +185,11 @@ int main()
 |-
 | GND || GND || GND || GND || GND || GND || GND
 |-
-| p20 || SIG || | || | || | || | || 
+| p20 || SIG || nc || nc || nc || nc || 
 |-
-| p21 || | || SIG || | || | || | || 
+| p21 || nc || SIG || nc || nc || nc || 
 |-
-| p22 || | || | || SIG  || | || ||| 
+| p22 || nc || nc || SIG  || nc || nc || 
 |-
 | p26 || | || | || | || SHDN || |||
 |-
