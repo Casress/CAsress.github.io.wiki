@@ -42,6 +42,29 @@ Block Diagram for Project:
 * Class D Audio Amplifier
 * Adafruit Bluetooth Module
 
+=Working Project/Demonstrations=
+When an object comes within 250 mm of any of the sensors’ ranges, the corresponding haptic motor will start vibration underneath the mask. The following demos show this functionality.
+
+
+==Demo 1: General functionality==
+In this demo, the wearer (with his eyes closed) verbally calls out where the obstructing object is
+
+
+https://youtu.be/QsMrKF0TpdY
+
+
+==Demo 2: Sensor Range==
+In this demo, the wearer puts his thumb up when the motors are vibrating, and puts it down when the motor stops. This shows to showcase sensor range.
+
+
+https://youtu.be/FN4psffREso?feature=shared
+
+==Demo 3: Spider Alarm== 
+This video showcases the Spider Alarm, which is activated from a button press on a controller in the Adafruit Bluefruit Connect app.
+
+
+https://youtu.be/uroURP_Fbag?feature=shared
+
 =Software=
 Main.cpp for Spidey sense mask
 <code>
