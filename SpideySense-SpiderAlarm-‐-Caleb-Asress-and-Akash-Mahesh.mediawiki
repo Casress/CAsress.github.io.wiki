@@ -178,6 +178,7 @@ int main()
 </code>
 
 =Setup/Connection Guide=
+* The motors were slipped inside of the mask so that the user can feel them better, while the sensors were taped to the right, left, and back of the mask.
 {| class="wikitable"
 ! MBED!! Motor !! Motor !! Motor !! Lidar Sensor !! UltraSonic Sensor !! UltraSonic Sensor
 |-
@@ -201,11 +202,11 @@ int main()
 |-
 | p6 || ||  ||  ||  || TRIG || 
 |-
-| p7 || ||  ||  ||  || ECHO || 
+| p7 ||  || || || || ECHO || 
 |-
-| p12 ||  ||  || ||  ||  || TRIG
+| p12 || || || || || || TRIG
 |-
-| p13 ||  ||  || || |||| ECHO
+| p13 || ||  || || || || ECHO
 |-
 
 |}
