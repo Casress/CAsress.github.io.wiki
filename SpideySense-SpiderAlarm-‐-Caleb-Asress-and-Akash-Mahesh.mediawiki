@@ -154,6 +154,39 @@ int main()
 }
 </code>
 
+=Setup/Connection Guide=
+! MBED!! Motor !! Motor !! Motor !! Lidar Sensor !! UltraSonic Sensor !! UltraSonic Sensor
+|-
+| 3.3V  || VCC || VCC || VCC || VIN || Row 1, Col 6 || Row 1, Col 7
+|-
+| GND || GND || GND || GND || GND || GND || GND
+|-
+| p20 || SIG || || Row 3, Col 4 || Row 3, Col 5 || Row 3, Col 6 || Row 3, Col 7
+|-
+| p21 ||  || SIG ||  || Row 4, Col 5 || Row 4, Col 6 || Row 4, Col 7
+|-
+| p22 || Row 5, Col 2 || SIG ||   ||  || Row 5, Col 6 || Row 5, Col 7
+|-
+| p26 || Row 6, Col 2 || Row 6, Col 3 || Row 6, Col 4 || SHDN || Row 6, Col 6 || Row 6, Col 7
+|-
+| p27|| Row 7, Col 2 || Row 7, Col 3 || Row 7, Col 4 || SCL || Row 7, Col 6 || Row 7, Col 7
+|-
+| p28 || Row 8, Col 2 || Row 8, Col 3 || Row 8, Col 4 || SDA || Row 8, Col 6 || Row 8, Col 7
+|-
+| 5V || Row 9, Col 2 || Row 9, Col 3 || Row 9, Col 4 || Row 9, Col 5 || VCC || VCC
+|-
+| p6 || Row 10, Col 2 || Row 10, Col 3 || Row 10, Col 4 || Row 10, Col 5 || TRIG || Row 10, Col 7
+|-
+| p7 || Row 11, Col 2 || Row 11, Col 3 || Row 11, Col 4 || Row 11, Col 5 || ECHO || Row 11, Col 7
+|-
+| p12 || Row 12, Col 2 || Row 12, Col 3 || Row 12, Col 4 || Row 12, Col 5 ||  || TRIG
+|-
+| p13 || Row 13, Col 2 || Row 13, Col 3 || Row 13, Col 4 || Row 13, Col 5 || Row 13, Col 6 || ECHO
+|-
+| Row 14, Col 1 || Row 14, Col 2 || Row 14, Col 3 || Row 14, Col 4 || Row 14, Col 5 || Row 14, Col 6 || Row 14, Col 7
+|}
+
+
 =Future Work=
 * Mainly, we want to add more sensor/motor combos to increase the precision of the tingling sensation.
 * Add intelligent threat detection for the Spidey Sense
