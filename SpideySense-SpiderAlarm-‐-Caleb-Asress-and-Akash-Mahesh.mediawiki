@@ -155,165 +155,120 @@ int main()
 </code>
 
 =Setup/Connection Guide=
-Setup/Connection Guide=
-Mbed
-Speaker
-Amp
-bluetooth
-Lidar Sensor
-UltraSonic Sensor
-UltraSonic Sensor
-3.3v
-
-
-Pwr +
-VCC
-VIN
-
-
-
-
-GND
-
-
-Pwr -
-GND
-GND
-GND
-GND
-p20
-SIG
-
-
-
-
-
-
-
-
-
-
-p21
-
-
-SIG
-
-
-
-
-
-
-
-
-p22
-
-
-
-
-SIG
-
-
-
-
-
-
-p26
-
-
-In +
-
-
-SHDN
-
-
-
-
-
-
-
-
-
-
-
-
-SCL
-
-
-
-
-
-
-
-
-
-
-
-
-SDA
-
-
-
-
-
-
-
-
-
-
-VIN
-
-
-VCC
-VCC
-
-
-
-
-
-
-
-
-
-
-TRIG
-
-
-
-
-
-
-
-
-
-
-
-
-ECHO
-
-
-
-
-+
-Out +
-
-
-
-
-
-
-TRIG
-
-
--
-Out -
-
-
-
-
-
-
-ECHO
-
+{| class="wikitable" 
+|-
+! MBED
+! Motor
+! Motor
+! Motor
+! Lidar Sensor
+! Ultrasonic Sensor
+! style="font-family:Arial, Helvetica, sans-serif !important;" | UltraSonic Sensor
+|-
+| 3.3V
+| VCC
+| VCC
+| VCC
+| VCC
+| 
+| 
+|-
+| GND
+| GND
+| GND
+| GND
+| GND
+| GND
+| GND
+|-
+| P20
+| SIG
+| 
+| 
+| 
+| 
+| 
+|-
+| P21
+| 
+| SIG
+| 
+| 
+| 
+| 
+|-
+| P22
+| 
+| 
+| SIG
+| 
+| 
+| 
+|-
+| P26
+| 
+| 
+| 
+| SHDN
+| 
+| 
+|-
+| p28
+| 
+| 
+| 
+| SDA
+| 
+| 
+|-
+| p27
+| 
+| 
+| 
+| SCL
+| 
+| 
+|-
+| 5V
+| 
+| 
+| 
+| 
+| VCC
+| VCC
+|-
+| p6
+| 
+| 
+| 
+| 
+| TRIG
+| 
+|-
+| p7
+| 
+| 
+| 
+| 
+| 
+| ECHO
+|-
+| p12
+| 
+| 
+| 
+| 
+| TRIG
+| 
+|-
+| p13
+| 
+| 
+| 
+| 
+| 
+| ECHO
+|}
 
 
 =Future Work=
