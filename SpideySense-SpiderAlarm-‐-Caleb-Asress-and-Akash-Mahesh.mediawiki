@@ -201,11 +201,11 @@ int main()
 |-
 | p6 || nc || nc || nc || nc || TRIG || nc
 |-
-| p7 || | || | || | || | || ECHO || 
+| p7 || nc || nc || nc || nc || ECHO || nc 
 |-
-| p12 || | || | || | || | || | || TRIG
+| p12 || nc || nc || nc || nc || nc || TRIG
 |-
-| p13 || | || | || | || | || | || ECHO
+| p13 || nc || nc || nc || nc || nc || ECHO
 |-
 
 |}
