@@ -33,3 +33,11 @@ Block Diagram for Project:
 
 
 ![ECEblockdiagram](https://github.com/Casress/CAsress.github.io/assets/100976527/5b39c576-a56c-4e03-90eb-8f1c0050e574)
+
+=Parts List=
+* 2x MBED LPC1768
+* 3x Seed Studio Vibration Motors
+* 2x Ultrasonic Sensor
+* VL53L0X Adafruit ToF Sensor
+* Class D Audio Amplifier
+* Adafruit Bluetooth Module
