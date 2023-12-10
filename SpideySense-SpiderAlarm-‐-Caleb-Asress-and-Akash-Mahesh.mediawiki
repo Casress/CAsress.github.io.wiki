@@ -30,7 +30,6 @@ To pair alongside the Spiderman mask, we developed a bluetooth â€œSpider Alarmâ€
 
 
 Block Diagram for Project:
-
 https://github.com/Casress/CAsress.github.io/assets/100976527/5b39c576-a56c-4e03-90eb-8f1c0050e574
 
 =Parts List=
