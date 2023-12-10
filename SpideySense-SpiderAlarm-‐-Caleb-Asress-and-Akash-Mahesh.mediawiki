@@ -213,15 +213,15 @@ int main()
 {| class="wikitable"
 ! MBED!! Speaker !! Audio Amplifier !! BlueTooth !
 |-
-| 3.3V  ||  || pwr + ||  
+| 3.3V  ||  || pwr + ||  ||
 |-
-| GND ||  || pwr -  || GND and CTS
+| GND ||  || pwr -  || GND and CTS||
 |-
 | p26 || SIG || || 
 |-
 |  ||  + || out + ||  ||
 |-
-| || - || out -||   
+| || - || out -||   ||
 |-
 | nc ||  ||  || RTS || 
 |-
